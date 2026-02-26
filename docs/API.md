@@ -134,5 +134,3 @@ Error body:
 
 - Swagger UI: `/docs`
 - OpenAPI JSON: `/openapi.json`
-
-Developed with *Codex*

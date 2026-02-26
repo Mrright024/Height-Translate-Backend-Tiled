@@ -134,3 +134,5 @@ Example:
 ## API
 
 See full API details in `docs/API.md`.
+
+Developed with *Codex*
